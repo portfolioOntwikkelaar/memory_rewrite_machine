@@ -1,0 +1,13 @@
+{
+    "childhood_event": {
+        "content": "neglectful upbringing",
+        "timestamp": 1998,
+        "emotion": -0.8
+    },
+    "school_experience": {
+        "content": "social isolation",
+        "timestamp": 2008,
+        "emotion": -0.6
+    }
+    
+}
